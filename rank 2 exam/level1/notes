@@ -1,0 +1,12 @@
+
+
+3. Remember for your 42 exam
+Timeout ≠ Compilation error
+- Compilation error: Your code cannot compile.
+- Segmentation fault: Your program tries to access invalid memory.
+- Timeout: Your program does not finish within the tester's time limit.
+- Infinite loop: Your loop never ends, which often causes a timeout.
+Exam tip: Whenever you write a while loop, ask yourself:
+1. Does i increase?
+2. Can the while condition eventually become false?
+3. Is i++ accidentally inside an if?
